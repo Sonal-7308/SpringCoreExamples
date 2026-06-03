@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+
+	<bean class="in.scalive.beans.Student" id="s1">
+		<constructor-arg value="101" type="int" />
+		<constructor-arg value="Amit" type="String" />
+		<constructor-arg type="in.scalive.beans.Address">
+			
+			<bean class="in.scalive.beans.Address" >
+				<property name="houseNo" value="12" />
+				<property name="locality" value="Shastri Nagar" />
+				<property name="city" value="Bhopal" />
+
+			</bean>
+		</constructor-arg>
+
+	</bean>
+
+</beans>

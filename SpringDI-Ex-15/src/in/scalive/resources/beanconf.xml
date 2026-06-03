@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+      <bean class="in.scalive.beans.LapTop" id="lp1">
+        <property name="brand" value="Dell" />
+      </bean>
+      <bean class="in.scalive.beans.DeskTop" id="dp2">
+        <property name="brand" value="Lennovo" />
+      </bean>
+      <bean class="in.scalive.beans.Programmer" name="pr1">
+        <property name="name" value="Ravi" />
+        <property name="cmp" ref="lp1"/>
+      </bean>
+      <bean class="in.scalive.beans.Programmer" name="pr2">
+        <property name="name" value="Anand" />
+        <property name="cmp" ref="dp2"/>
+      </bean>
+
+</beans>

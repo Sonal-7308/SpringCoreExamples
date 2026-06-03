@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+<bean id="t1" class="in.scalive.beans.Teacher">
+	<property value="Mr. Kumar" name="name" />
+	<property ref="s1" name="student" />
+</bean>
+<bean id="s1" class="in.scalive.beans.Student">
+	<property name="roll" value="101"/>
+	<property name="name" value="Deepak"/>
+	<property ref="t1" name="teacher"/>
+</bean>
+</beans>
